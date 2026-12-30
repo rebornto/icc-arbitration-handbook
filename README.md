@@ -1,5 +1,7 @@
 # 国际商事仲裁 · 开卷考点手册
 
+> 姊妹手册：《国际人权法》→ <https://github.com/rebornto/human-rights-handbook>　｜　两本合辑 → <https://github.com/rebornto/law-exam-handbooks>
+
 20 页 A4 双栏、8.5pt 的《国际商事仲裁》开卷考点手册：127 个考点、422 条易错，每个考点按「要件 → 条文 → 易错 → 可抄句式 → 案例」排列，考场上翻到就能抄。
 
 ![pages](https://img.shields.io/badge/pages-20-informational) ![keypoints](https://img.shields.io/badge/keypoints-127-success) ![pitfalls](https://img.shields.io/badge/pitfalls-422-critical) ![lang](https://img.shields.io/badge/lang-zh__CN-blue) ![license](https://img.shields.io/badge/license-non--commercial-orange)
